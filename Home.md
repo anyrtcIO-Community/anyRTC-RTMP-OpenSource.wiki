@@ -3,6 +3,7 @@ Welcome to the AnyRTC-RTMP wiki!
 ##为何使用srs_librtmp
 * 请查考srs官方说明：https://github.com/ossrs/srs/wiki/v2_CN_SrsLibrtmp#export-srs-librtmp
 * 本人对官方说明表示十分的赞同。
+* 题外话，国内类似SRS这样的优质开源项目不是很多，无论后面的路怎么走，我们也无法抹去SRS为中国开源项目做出的贡献
 
 ##为何使用WebRTC做为主框架
 * WebRTC项目成熟，是不可多得的多媒体开源的好项目
