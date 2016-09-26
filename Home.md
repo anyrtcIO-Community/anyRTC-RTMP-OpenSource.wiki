@@ -18,7 +18,7 @@ Welcome to the AnyRTC-RTMP wiki!
 ##RoadMap
 * 支持Windows平台（跨平台框架牛逼都吹出去了，咋能少掉软老大）
 * Android美颜（项目推出来被人KO最多的就是你，一定会搞定你的）
-* Release 1.0 （上面两个搞定的时刻就是你出身的日期）
+* Release 1.0 （上面两个搞定的时刻就是你出生的日期）
 * 全面兼容市面的RTMP服务器 （做到有容乃大）
 * Release 2.0 （...）
 
